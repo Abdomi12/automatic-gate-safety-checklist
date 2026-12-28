@@ -57,7 +57,7 @@ The photocell beam is the gate's most important safety feature. While the gate i
 > [!WARNING]
 > Never test the beam with your body, and never let a child or pet stand in the gate path during a test. If the gate continues closing through the beam, switch off automatic use and arrange a repair.
 
-In Abu Dhabi, heat and fine sand quietly work against sensors, batteries and moving parts, and the [automaticgates](https://automaticgates-abudhabi.com/) team sees the same pattern across villa and compound entrances: a dusty lens or a slightly shifted sensor post can make a healthy motor look faulty. Cleaning and alignment checks therefore come before any part is replaced, because the cheapest repair is often the one that avoids replacing the wrong component.
+In Abu Dhabi, heat and fine sand quietly work against sensors, batteries and moving parts, and the [Automatic Gate Repair In Abu Dhabi](https://automaticgates-abudhabi.com/) team sees the same pattern across villa and compound entrances: a dusty lens or a slightly shifted sensor post can make a healthy motor look faulty. Cleaning and alignment checks therefore come before any part is replaced, because the cheapest repair is often the one that avoids replacing the wrong component.
 
 ## Warning signs that need attention
 
