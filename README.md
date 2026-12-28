@@ -1,107 +1,132 @@
 # automatic-gate-safety-checklist
 A monthly safety and maintenance checklist for automatic gates, garage doors and barriers — sensors, tracks, remotes, batteries and warning signs to watch.
+<div align="center">
+
 # Automatic Gate Safety Checklist
 
 ### Monthly checks every homeowner can do
 
-An automatic gate usually fails slowly, not suddenly.
+![Automatic Gate Safety Checklist](cover-automatic-gate-safety-premium.jpg)
 
-Dust in a sensor, a dry hinge, a tired battery, or sand in the track can build up quietly until the gate stops halfway.
+**15 minutes a month · No special tools · Sliding, swing and barrier gates**
 
-This calm **15-minute monthly routine** helps you catch small problems while they are still cheap and easy to fix.
-
-> **Safety first:** You do not need tools for these checks. Anything electrical, inside the motor housing, or involving springs and cables belongs to a qualified technician.
+</div>
 
 ---
 
-## ✅ The monthly walk-around
+An automatic gate rarely fails without warning. It starts with a slower opening, a new grinding sound, a sensor that reverses the gate on a clear driveway, or a remote that only works when you stand close. A short monthly routine catches those early signs while the fix is still simple, and it keeps the safety system ready for the people and vehicles passing through every day.
 
-### 1. Watch one full cycle
+> [!IMPORTANT]
+> These checks cover cleaning, observation and basic testing only. Motors, control boards, springs, cables and mains wiring belong to a qualified gate technician.
 
-Open and close the gate completely. Watch and listen.
+## Contents
 
-Healthy movement is smooth and even. Note down any:
+- [The monthly walk-around](#the-monthly-walk-around)
+- [Safety sensor test](#safety-sensor-test)
+- [Warning signs that need attention](#warning-signs-that-need-attention)
+- [Hot and dusty climate care](#hot-and-dusty-climate-care)
+- [Monthly log template](#monthly-log-template)
 
-- Jerking
-- Grinding or squealing
-- New delay before movement starts
+## The monthly walk-around
 
-### 2. Test the safety sensors
+| Check | What to look for | Healthy result |
+|---|---|---|
+| Full open and close cycle | Jerking, scraping, delay or uneven speed | Smooth movement from start to finish |
+| Sliding track or swing arc | Sand, stones, leaves and branches | Clear path with nothing touching the gate |
+| Hinges, rollers and wheels | Rust, cracks, sagging or worn edges | Gate sits level and moves without rubbing |
+| Sensor lenses | Dust film, insects, loose housing | Clean lenses facing each other directly |
+| Remote and keypad | Weak range or missed commands | Reliable response from the usual distance |
+| Backup battery | Short cycle or complete failure during a test | One full cycle without mains power |
+| Cables and control box | Cuts, loose covers or water marks | Dry, closed and undamaged |
 
-While the gate is closing, pass your hand through the sensor beam near the ground.
+### Quick checklist
 
-The gate should stop or reverse immediately.
+- [ ] Watch one complete opening and closing cycle
+- [ ] Listen for grinding, squealing, clicking or humming
+- [ ] Sweep the track and clear the swing path
+- [ ] Wipe both safety sensor lenses with a soft cloth
+- [ ] Test the safety beam before using the gate normally
+- [ ] Check remote range and replace weak batteries in pairs
+- [ ] Look for rust, loose fittings and damaged cables
+- [ ] Write the date and result in the monthly log
 
-> Never test with your body, a child, or a pet. If the gate keeps moving, stop using automatic mode and get the sensors checked.
+## Safety sensor test
 
-### 3. Clear the track and path
+The photocell beam is the gate's most important safety feature. While the gate is closing, pass a hand through the beam close to the ground and watch the response. The gate should stop or reverse straight away, every time.
 
-Sweep away:
+> [!WARNING]
+> Never test the beam with your body, and never let a child or pet stand in the gate path during a test. If the gate continues closing through the beam, switch off automatic use and arrange a repair.
 
-- Sand
-- Stones
-- Leaves
-- Anything blocking a swing-gate arc
+In Abu Dhabi, heat and fine sand quietly work against sensors, batteries and moving parts, and the [automaticgates](https://automaticgates-abudhabi.com/) team sees the same pattern across villa and compound entrances: a dusty lens or a slightly shifted sensor post can make a healthy motor look faulty. Cleaning and alignment checks therefore come before any part is replaced, because the cheapest repair is often the one that avoids replacing the wrong component.
 
-In dusty climates, this one habit prevents many motor problems.
+## Warning signs that need attention
 
-### 4. Check hinges, rollers, and wheels
+| Warning sign | Possible cause | Sensible next step |
+|---|---|---|
+| Gate reverses on a clear driveway | Dirty or misaligned photocells | Clean both lenses, then test the beam again |
+| Motor hums but the gate stays still | Jammed track, worn gearbox or failed capacitor | Stop repeated attempts and book a diagnosis |
+| Gate moves slower in hot weather | Weak battery, dry moving parts or motor strain | Check the battery and arrange servicing |
+| Remote range keeps shrinking | Flat remote batteries or receiver interference | Replace the batteries before changing the receiver |
+| Gate scrapes the ground | Worn wheels, loose hinges or a shifted post | Avoid forcing it and have the alignment checked |
+| Control box shows moisture | Damaged seal or cracked cover | Switch off power and call a technician |
 
-Look for:
+Repeatedly pressing the remote rarely clears a real fault. It can overheat the motor, wear the gearbox and turn a small repair into a larger one. Note what happened, when it started, and whether the safety sensors still reverse the gate. That short record helps a technician arrive with the right parts.
 
-- Rust streaks
-- Cracked rollers
-- Sagging or scraping
-- Bent or broken parts
+## Hot and dusty climate care
 
-A suitable lubricant can help hinges. Bent or broken parts need a technician.
+**After a sandstorm**
 
-### 5. Check remotes and keypad
+- Sweep packed sand from the sliding track
+- Wipe the sensor lenses gently
+- Check that no branch or debris blocks the beam
+- Run one full cycle and listen for new sounds
 
-Weak range usually means remote batteries first.
+**Before summer**
 
-Replace batteries in pairs, then test again from your usual distance.
+- Test the backup battery
+- Replace ageing remote batteries
+- Check rubber seals around the control box
+- Book professional servicing before peak heat
 
-### 6. Test battery backup
+**All year**
 
-If your system has a backup battery, test it every few months.
+- Keep plants trimmed away from the gate path
+- Keep the driveway drainage clear around the track
+- Never wash electrical parts with a pressure hose
+- Keep the manual release method known to the household
 
-Switch off mains power briefly and run one full cycle. A battery that cannot finish one cycle will not help during a real outage.
+## Monthly log template
+
+Copy this small table into a notebook or phone note. A year of entries makes patterns easy to spot, from a battery that fades every summer to a sensor that only fails after dusty weather.
+
+| Date | Cycle smooth | Sensor test | Track clear | Remote range | Notes |
+|---|---|---|---|---|---|
+| 2026-01-05 | Yes | Passed | Yes | Normal | Cleaned both sensor lenses |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+<details>
+<summary><strong>What to tell a technician when you call</strong></summary>
+
+- Gate type: sliding, swing, bi-folding or barrier
+- Motor brand, if the label is visible
+- What the gate does now and what changed
+- When the problem started
+- Whether the safety beam still stops the gate
+- Whether the remote, keypad and backup battery work
+- A short phone video of one cycle, taken from a safe position
+
+</details>
 
 ---
 
-## ⚠️ Warning signs to act on quickly
+<div align="center">
 
-- Gate reverses for no visible reason
-- Gate refuses to close fully
-- Grinding, clicking, or humming without movement
-- Damaged cables or sensor housings
-- Gate moves much slower than before
+**A calm monthly check keeps an automatic gate safe, quiet and reliable.**
 
-When a fault appears, a licensed local specialist is the safest route. Homeowners in the UAE often keep the number of a gate and barrier repair company such as https://automaticgates-abudhabi.com/ saved before they need it, because a gate stuck open is a security problem and a gate stuck closed can trap a vehicle inside.
+</div>
 
-Tell the technician what you observed — when the noise started, and whether the sensors still reverse the gate. That helps them arrive with the right parts first time.
-
----
-
-## ☀️ Seasonal notes for hot, dusty climates
-
-- Service the gate before the hottest months
-- After sandstorms, clean sensor lenses with a soft cloth
-- Check tracks again after dusty weather
-- Trim vegetation away from the gate path
-
----
-
-## 📝 Keep a simple log
-
-One phone note per year is enough:
-
-| Date | Checked | Anything unusual? | Service visit |
-|---|---|---|---|
-| 2026-12-28 | Sensors, track, remotes | None | — |
-
-Patterns become obvious in a log, and that history makes professional servicing faster and cheaper.
 
 ---
 
